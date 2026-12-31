@@ -104,7 +104,7 @@ function attachEventListeners() {
   const menu = document.getElementById('navMenu');
   if (toggle && menu) {
     toggle.addEventListener('click', () => {
-      menu.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', String(menu.classList.toggle('open')));
     });
   }
 
@@ -176,12 +176,19 @@ function attachEventListeners() {
   }
 };
 
-window.addEventListener('popstate', () => {
-  renderApp();
+function closeNavigation() {
+  document.querySelectorAll('.nav-menu details[open]').forEach(item => item.removeAttribute('open'));
+  document.getElementById('navMenu')?.classList.remove('open');
+  document.getElementById('mobileMenuBtn')?.setAttribute('aria-expanded', 'false');
+}
+
+document.addEventListener('click', event => {
+  if (event.target instanceof Element && !event.target.closest('.site-header')) closeNavigation();
 });
 
-// Initial boot
-document.addEventListener('DOMContentLoaded', () => {
-  renderApp();
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape') closeNavigation();
 });
+
+window.addEventListener('popstate', renderApp);
 renderApp();

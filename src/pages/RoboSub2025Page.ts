@@ -2,7 +2,7 @@ export function renderRoboSub2025Page(): string {
   const teamImg = '/images/f0621d_18d47c691bc94a648ca5dea_bc1f719001.jpg';
 
   return `
-    <section class="section" style="padding-top: 50px; background: var(--bg-page);">
+    <section class="section inner-page">
       <div class="container">
         <div class="section-header">
           <span class="badge">International Competition</span>
@@ -37,7 +37,7 @@ export function renderRoboSub2025Page(): string {
           <div style="border-radius: var(--radius-md); overflow: hidden; margin-bottom: 28px; background: #E2E8F0; border: 1px solid var(--border-color);">
             <img src="${teamImg}" alt="Okanagan Marine Robotics at RoboSub 2025" style="width: 100%; max-height: 520px; object-fit: cover;" />
           </div>
-          <h2 style="font-size: 2rem; font-weight: 800; color: var(--navy-deep); margin-bottom: 14px; text-transform: uppercase;">
+          <h2 style="font-size: 2rem; font-weight: 800; color: var(--navy-deep); margin-bottom: 14px;">
             Doubling Our Footprint in California
           </h2>
           <p style="color: var(--text-body); font-size: 1.1rem; line-height: 1.8; margin-bottom: 24px;">

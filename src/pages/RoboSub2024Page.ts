@@ -2,7 +2,7 @@ export function renderRoboSub2024Page(): string {
   const teamImg = '/images/f0621d_7d1cf09c5504420f85a4b78_8872e33b3c.jpg';
 
   return `
-    <section class="section" style="padding-top: 50px; background: var(--bg-page);">
+    <section class="section inner-page">
       <div class="container">
         <div class="section-header">
           <span class="badge">Inaugural Debut</span>
@@ -37,7 +37,7 @@ export function renderRoboSub2024Page(): string {
           <div style="border-radius: var(--radius-md); overflow: hidden; margin-bottom: 28px; background: #E2E8F0; border: 1px solid var(--border-color);">
             <img src="${teamImg}" alt="Okanagan Marine Robotics at RoboSub 2024" style="width: 100%; max-height: 520px; object-fit: cover;" />
           </div>
-          <h2 style="font-size: 2rem; font-weight: 800; color: var(--navy-deep); margin-bottom: 14px; text-transform: uppercase;">
+          <h2 style="font-size: 2rem; font-weight: 800; color: var(--navy-deep); margin-bottom: 14px;">
             From Kelowna to California
           </h2>
           <p style="color: var(--text-body); font-size: 1.1rem; line-height: 1.8; margin-bottom: 20px;">

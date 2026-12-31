@@ -2,7 +2,7 @@ export function renderAuvSoftwarePage(): string {
   const teamRoster = "Kurt Galanto (Software Lead), Hammad Tariq, Arsh Mehta, Jia Yi Lu, Chigoziri Okpanku, Aditya Patel.";
 
   return `
-    <section class="section" style="padding-top: 50px; background: var(--bg-page);">
+    <section class="section inner-page">
       <div class="container">
         <div class="section-header">
           <span class="badge">AUV Subsystems</span>
@@ -12,7 +12,7 @@ export function renderAuvSoftwarePage(): string {
 
         <div class="card" style="margin-bottom: 40px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 20px;">
           <div>
-            <h3 style="font-size: 1.25rem; font-weight: 800; color: var(--navy-deep); margin-bottom: 4px; text-transform: uppercase;">Software Subteam Roster</h3>
+            <h3 style="font-size: 1.25rem; font-weight: 800; color: var(--navy-deep); margin-bottom: 4px;">Software Subteam Roster</h3>
             <p style="color: var(--text-body);">${teamRoster}</p>
           </div>
           <div style="display: flex; gap: 12px; flex-wrap: wrap;">
@@ -29,7 +29,7 @@ export function renderAuvSoftwarePage(): string {
         <!-- Architecture Overview -->
         <div class="card" style="margin-bottom: 50px;">
           <span class="badge" style="width: fit-content; margin-bottom: 12px;">System Architecture</span>
-          <h2 style="font-size: 2rem; font-weight: 800; color: var(--navy-deep); margin-bottom: 14px; text-transform: uppercase;">5-Tier Control Hierarchy</h2>
+          <h2 style="font-size: 2rem; font-weight: 800; color: var(--navy-deep); margin-bottom: 14px;">5-Tier Control Hierarchy</h2>
           <p style="color: var(--text-body); font-size: 1.05rem; line-height: 1.8; margin-bottom: 24px;">
             Our software stack is organized using an industry-standard Subsea Control Hierarchy, isolating low-level hardware actuation from high-level strategic reasoning. This guarantees that individual node failures never compromise vehicle stability.
           </p>
@@ -64,7 +64,7 @@ export function renderAuvSoftwarePage(): string {
         <div class="card-grid">
           <div class="card">
             <span class="badge" style="width: fit-content; margin-bottom: 12px;">Computer Vision</span>
-            <h3 style="font-size: 1.45rem; font-weight: 800; color: var(--navy-deep); margin-bottom: 10px; text-transform: uppercase;">YOLOv8 & OpenCV Pipeline</h3>
+            <h3 style="font-size: 1.45rem; font-weight: 800; color: var(--navy-deep); margin-bottom: 10px;">YOLOv8 & OpenCV Pipeline</h3>
             <p style="color: var(--text-body); line-height: 1.6; margin-bottom: 16px;">
               Trained on hundreds of synthetic and in-pool annotated images, our deep neural networks accurately recognize underwater gates, torpedo targets, style markers, and bins despite water turbidity and shifting caustic sunlight.
             </p>
@@ -75,7 +75,7 @@ export function renderAuvSoftwarePage(): string {
 
           <div class="card">
             <span class="badge" style="width: fit-content; margin-bottom: 12px;">Mission Logic</span>
-            <h3 style="font-size: 1.45rem; font-weight: 800; color: var(--navy-deep); margin-bottom: 10px; text-transform: uppercase;">Behavior Tree Planner</h3>
+            <h3 style="font-size: 1.45rem; font-weight: 800; color: var(--navy-deep); margin-bottom: 10px;">Behavior Tree Planner</h3>
             <p style="color: var(--text-body); line-height: 1.6; margin-bottom: 16px;">
               Our automated planning system relies on reactive Behavior Trees. If a target is lost or obstructed by bubbles, the vehicle gracefully pivots into a localized search pattern before timing out and moving to the next objective.
             </p>
@@ -86,23 +86,20 @@ export function renderAuvSoftwarePage(): string {
 
           <div class="card">
             <span class="badge" style="width: fit-content; margin-bottom: 12px;">Acoustic Localization</span>
-            <h3 style="font-size: 1.45rem; font-weight: 800; color: var(--navy-deep); margin-bottom: 10px; text-transform: uppercase;">Hydrophone TDoA Processing</h3>
+            <h3 style="font-size: 1.45rem; font-weight: 800; color: var(--navy-deep); margin-bottom: 10px;">Hydrophone TDoA Processing</h3>
             <p style="color: var(--text-body); line-height: 1.6; margin-bottom: 16px;">
               To locate the underwater acoustic pinger, Ogopogo samples signals from an array of 4 subsea hydrophones. Phase differences are processed using cross-correlation algorithms to compute precise 3D azimuth and elevation bearings.
             </p>
-            <div style="background: #F8FAFC; border-radius: var(--radius-sm); padding: 12px; text-align: center; border: 1px solid var(--border-color); margin-top: auto;">
-              <img src="/images/image_4158e25f29.png" alt="Acoustic Signal Processing" style="max-height: 180px; margin: 0 auto; object-fit: contain;" />
-            </div>
           </div>
 
           <div class="card">
             <span class="badge" style="width: fit-content; margin-bottom: 12px;">Digital Twin</span>
-            <h3 style="font-size: 1.45rem; font-weight: 800; color: var(--navy-deep); margin-bottom: 10px; text-transform: uppercase;">Stonefish Subsea Simulation</h3>
+            <h3 style="font-size: 1.45rem; font-weight: 800; color: var(--navy-deep); margin-bottom: 10px;">Stonefish Subsea Simulation</h3>
             <p style="color: var(--text-body); line-height: 1.6; margin-bottom: 16px;">
               We replicate competition ocean dynamics in Stonefish, simulating hydrodynamic drag, thruster fluid dynamics, synthetic camera distortion, and buoyancy imbalances to validate full mission logic before touching pool water.
             </p>
             <div style="background: #F8FAFC; border-radius: var(--radius-sm); padding: 12px; text-align: center; border: 1px solid var(--border-color); margin-top: auto;">
-              <img src="/images/image_3160a37482.png" alt="Stonefish Subsea Simulator" style="max-height: 180px; margin: 0 auto; object-fit: contain;" />
+              <img src="/images/image_3f50d53243.png" alt="Stonefish Subsea Simulator" style="max-height: 180px; margin: 0 auto; object-fit: contain;" />
             </div>
           </div>
         </div>

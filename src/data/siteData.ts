@@ -24,7 +24,7 @@ export const siteConfig = {
   email: "okmarinerobotics@gmail.com",
   address: "3333 University Way, Kelowna, BC V1V 1V7",
   logo: "/images/logo.png",
-  heroImage: "/images/f0621d_ad521d06bcb34a83843dba8_7125f3114c.jpg",
+  heroImage: "/images/7f1478_018bb6a4cb944911b576c99_33fe94fcab.png",
   poolTestingImage: "/images/IMG_6937_ed835537a9.jpg",
   socials: {
     instagram: "https://www.instagram.com/okmarinerobotics/",
@@ -41,56 +41,46 @@ export const siteConfig = {
 };
 
 export const navItems = [
-  { label: "Home", path: "/" },
   {
-    label: "About",
+    label: "Projects",
     children: [
-      { label: "Our Team", path: "/our-team" },
-      { label: "Our Journey", path: "/our-journey" },
-      { label: "Gallery", path: "/gallery" }
-    ]
-  },
-  {
-    label: "AUV",
-    children: [
-      { label: "AUV Overview", path: "/auv" },
-      { label: "Electrical", path: "/auv-electrical" },
-      { label: "Mechanical", path: "/auv-mechanical" },
-      { label: "Software", path: "/auv-software" }
-    ]
-  },
-  { label: "Hydrofoil", path: "/hydrofoil" },
-  { label: "Outreach", path: "/outreach" },
-  {
-    label: "Competitions",
-    children: [
+      { label: "AUV overview", path: "/auv" },
+      { label: "AUV mechanical", path: "/auv-mechanical" },
+      { label: "AUV electrical", path: "/auv-electrical" },
+      { label: "AUV software", path: "/auv-software" },
+      { label: "Hydrofoil", path: "/hydrofoil" },
       { label: "RoboSub 2025", path: "/robosub-2025" },
       { label: "RoboSub 2024", path: "/robosub-2024" }
     ]
   },
   {
-    label: "Sponsors",
+    label: "Our team",
     children: [
-      { label: "Our Sponsors", path: "/sponsors" },
-      { label: "Sponsorship Packages", path: "/sponsorships" }
+      { label: "Meet the team", path: "/our-team" },
+      { label: "Our journey", path: "/our-journey" },
+      { label: "Gallery", path: "/gallery" }
     ]
   },
-  { label: "Contact Us", path: "/contact-us", isCta: true }
+  { label: "Outreach", path: "/outreach" },
+  {
+    label: "Sponsors",
+    children: [
+      { label: "Our sponsors", path: "/sponsors" },
+      { label: "Sponsorship packages", path: "/sponsorships" }
+    ]
+  }
 ];
 
 export const homeData = {
   hero: {
-    title: "OKANAGAN MARINE ROBOTICS",
-    badge: "UBC Okanagan Engineering Design Team",
-    lead: "A student-led club crafting the future of marine design and robotics at the University of British Columbia, Okanagan.",
-    ctaPrimary: { label: "Our Journey", path: "/our-journey" },
-    ctaSecondary: { label: "Meet the Team", path: "/our-team" }
+    badge: "UBC Okanagan　 /　 Kelowna, BC",
+    lead: "We’re a student team building autonomous submarines and hydrofoils at the University of British Columbia."
   },
   stats: [
-    { value: "$59,000", label: "in Funding Acquired" },
-    { value: "21st", label: "Place Overall in RoboSub 2026 (58 Teams)" },
-    { value: "3rd", label: "Ranked Team in Canada" },
-    { value: "100+", label: "Active Student Engineers" }
+    { value: "80+", label: "Student members" },
+    { value: "2nd", label: "In Canada at RoboSub 2025" },
+    { value: "11th", label: "Worldwide at RoboSub 2025" },
+    { value: "$59k", label: "Funding secured" }
   ],
   whyUs: [
     {

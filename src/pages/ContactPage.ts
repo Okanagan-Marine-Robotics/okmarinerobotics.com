@@ -2,7 +2,7 @@ import { siteConfig } from '../data/siteData';
 
 export function renderContactPage(): string {
   return `
-    <section class="section" style="padding-top: 50px; background: var(--bg-page);">
+    <section class="section inner-page">
       <div class="container">
         <div class="section-header">
           <span class="badge">Get in Touch</span>
@@ -19,7 +19,7 @@ export function renderContactPage(): string {
                   <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
                 </div>
                 <div>
-                  <div style="font-size: 0.85rem; color: var(--text-muted); text-transform: uppercase; font-weight: 700;">Direct Email</div>
+                  <div style="font-size: 0.85rem; color: var(--text-muted); font-weight: 700;">Direct Email</div>
                   <a href="mailto:${siteConfig.email}" style="font-size: 1.15rem; font-weight: 700; color: var(--navy-deep);">
                     ${siteConfig.email}
                   </a>
@@ -36,7 +36,7 @@ export function renderContactPage(): string {
                   <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
                 </div>
                 <div>
-                  <div style="font-size: 0.85rem; color: var(--text-muted); text-transform: uppercase; font-weight: 700;">Campus Location</div>
+                  <div style="font-size: 0.85rem; color: var(--text-muted); font-weight: 700;">Campus Location</div>
                   <div style="font-size: 1.15rem; font-weight: 700; color: var(--navy-deep);">
                     School of Engineering
                   </div>
@@ -49,7 +49,7 @@ export function renderContactPage(): string {
             </div>
 
             <div class="card">
-              <h3 style="font-size: 1.25rem; font-weight: 800; color: var(--navy-deep); margin-bottom: 10px; text-transform: uppercase;">Connect on Social Media</h3>
+              <h3 style="font-size: 1.25rem; font-weight: 800; color: var(--navy-deep); margin-bottom: 10px;">Connect on Social Media</h3>
               <p style="color: var(--text-body); font-size: 0.92rem; margin-bottom: 16px;">
                 Follow our testing logs, competition travel videos, and prototype builds in real-time.
               </p>

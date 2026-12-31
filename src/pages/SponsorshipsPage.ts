@@ -9,7 +9,7 @@ export function renderSponsorshipsPage(): string {
   ];
 
   return `
-    <section class="section" style="padding-top: 50px; background: var(--bg-page);">
+    <section class="section inner-page">
       <div class="container">
         <div class="section-header">
           <span class="badge">Partner With Us</span>
@@ -53,18 +53,18 @@ export function renderSponsorshipsPage(): string {
         </div>
 
         <!-- Sponsor Spotlights -->
-        <h2 style="font-size: 2rem; font-weight: 800; color: var(--navy-deep); margin-bottom: 24px; text-align: center; text-transform: uppercase;">
+        <h2 style="font-size: 2rem; font-weight: 800; color: var(--navy-deep); margin-bottom: 24px; text-align: center;">
           Featured Partner Spotlights
         </h2>
         <div style="display: flex; flex-direction: column; gap: 20px; margin-bottom: 50px;">
           ${[...sponsorsData.platinum, ...sponsorsData.gold].map(s => `
-            <div class="card" style="display: grid; grid-template-columns: 220px 1fr; gap: 28px; align-items: center; padding: 24px;">
+            <div class="card feature-card">
               <div class="sponsor-card" style="min-height: 110px;">
                 <img src="${s.logo}" alt="${s.name}" loading="lazy" />
               </div>
               <div>
-                <div style="color: var(--ocean-blue); font-size: 0.85rem; font-weight: 700; text-transform: uppercase;">${s.tier}</div>
-                <h3 style="font-size: 1.5rem; font-weight: 800; color: var(--navy-deep); margin: 4px 0 8px; text-transform: uppercase;">${s.name}</h3>
+                <div style="color: var(--ocean-blue); font-size: 0.85rem; font-weight: 700;">${s.tier}</div>
+                <h3 style="font-size: 1.5rem; font-weight: 800; color: var(--navy-deep); margin: 4px 0 8px;">${s.name}</h3>
                 <p style="color: var(--text-body); line-height: 1.6;">${s.desc || 'Valued industry partner supporting student marine engineering and innovation.'}</p>
               </div>
             </div>
