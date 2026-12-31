@@ -185,6 +185,7 @@ export const teamData = {
         { name: "Leith Rigby", role: "Lead", program: "BASc Mechanical Engineering", img: "/images/team/leith-rigby.webp" },
         { name: "Isabella Mendoza", role: "Subteam Lead", img: "/images/team/isabella-mendoza.webp" },
         { name: "John Mabbayad", role: "Subteam Lead", img: "/images/team/john-mabbayad.webp" },
+        { name: "Rounik Nanrey", role: "Subteam Lead", img: "/images/team/rounik-nanrey.webp" },
         { name: "Ruben Botes", role: "Subteam Lead", img: "/images/team/ruben-botes.webp" },
         { name: "Amy Trent", role: "General Member", img: "/images/team/amy-trent.webp" },
         { name: "Andrei Danilevitch", role: "General Member", additionalRole: "AUV Software General Member", img: "/images/team/andrei-danilevitch.webp" },
@@ -193,9 +194,8 @@ export const teamData = {
         { name: "Ethan Fernandez", role: "General Member", img: "/images/team/ethan-fernandez.webp" },
         { name: "Isaac Mah", role: "General Member", img: "/images/team/isaac-mah.webp" },
         { name: "Katrina Anthony", role: "General Member", img: "/images/team/katrina-anthony.webp" },
-        { name: "Rounik Nanrey", role: "General Member", img: "/images/team/rounik-nanrey.webp" },
         { name: "Seha Oh", role: "General Member", img: "/images/team/seha-oh.webp" },
-        { name: "Tafara Munyoro", role: "General Member", img: "/images/team/tafara-munyoro.webp" },
+        { name: "Tafara Munyoro", role: "General Member", additionalRole: "Hydrofoil Mechanical General Member", img: "/images/team/tafara-munyoro.webp" },
         { name: "Yu Feng Zeng", role: "General Member", img: "/images/team/yu-feng-zeng.webp" },
       ]
     },
@@ -206,10 +206,15 @@ export const teamData = {
         { name: "Aditya Patel", role: "Subteam Lead", img: "/images/team/aditya-patel.webp" },
         { name: "Armaan Gill", role: "Subteam Lead", img: "/images/team/armaan-gill.webp" },
         { name: "Trevor Xu", role: "Subteam Lead", img: "/images/team/trevor-xu.webp" },
+        { name: "Caleb Wei", role: "General Member", img: "/images/team/caleb-wei.webp" },
         { name: "Esteban Herera", role: "General Member", img: "/images/team/esteban-herera.webp" },
-        { name: "Grant Yiu", role: "General Member", img: "/images/team/grant-yiu.webp" },
+        { name: "Grant Yiu", role: "General Member", additionalRole: "Hydrofoil Electrical General Member", img: "/images/team/grant-yiu.webp" },
         { name: "Hasan Mohammad", role: "General Member", additionalRole: "Management General Member", img: "/images/team/hasan-mohammad.webp" },
         { name: "Mahmoud Rabie", role: "General Member", img: "/images/team/mahmoud-rabie.webp" },
+        { name: "Nathan Holdsworth", role: "General Member", img: "/images/team/nathan-holdsworth.webp" },
+        { name: "Nimish Somawardana", role: "General Member", img: "/images/team/nimish-somawardana.webp" },
+        { name: "Ryan Xu", role: "General Member", img: "/images/team/ryan-xu.webp" },
+        { name: "Rylan Bratvold", role: "General Member", img: "/images/team/rylan-bratvold.webp" },
       ]
     },
     {
@@ -226,8 +231,28 @@ export const teamData = {
     {
       title: "AUV Integrated",
       members: [
-        { name: "Max Landry", role: "Subteam Lead", img: "/images/team/max-landry.webp" },
+        { name: "Ella Li", role: "General Member", img: "/images/team/ella-li.webp" },
         { name: "Japnoor Sidhu", role: "General Member", img: "/images/team/japnoor-sidhu.webp" },
+        { name: "Logan Nielsen", role: "General Member", img: "/images/team/logan-nielsen.webp" },
+      ]
+    },
+    {
+      title: "Hydrofoil Mechanical",
+      members: [
+        { name: "Lukas Schuler Desnoyers", role: "Lead", img: "/images/team/lukas-schuler-desnoyers.webp" },
+        { name: "Nate Katzer", role: "Subteam Lead", img: "/images/team/nate-katzer.webp" },
+        { name: "Jonas Ens", role: "General Member", img: "/images/team/jonas-ens.webp" },
+      ]
+    },
+    {
+      title: "Hydrofoil Electrical",
+      members: [
+        { name: "Andrew Kim", role: "Subteam Lead", img: "/images/team/andrew-kim.webp" },
+        { name: "Angela Zhang", role: "Subteam Lead", img: "/images/team/angela-zhang.webp" },
+        { name: "Phoenix Clark", role: "Subteam Lead", img: "/images/team/phoenix-clark.webp" },
+        { name: "Jerry Wang", role: "General Member", img: "/images/team/jerry-wang.webp" },
+        { name: "Ryan Zheng", role: "General Member", img: "/images/team/ryan-zheng.webp" },
+        { name: "Sabrina Bi", role: "General Member", img: "/images/team/sabrina-bi.webp" },
       ]
     },
     {
@@ -240,28 +265,13 @@ export const teamData = {
       title: "General Members",
       members: [
         { name: "Alan (Alankrit Gupta)", role: "General Member", img: "/images/team/alan-alankrit-gupta.webp" },
-        { name: "Andrew Kim", role: "General Member", img: "/images/team/andrew-kim.webp" },
-        { name: "Angela Zhang", role: "General Member", img: "/images/team/angela-zhang.webp" },
         { name: "Anhad Bhatia", role: "General Member", img: "/images/team/anhad-bhatia.webp" },
         { name: "Aseem Sandhu", role: "General Member", img: "/images/team/aseem-sandhu.webp" },
-        { name: "Caleb Wei", role: "General Member", img: "/images/team/caleb-wei.webp" },
-        { name: "Ella Li", role: "General Member", img: "/images/team/ella-li.webp" },
-        { name: "Jerry Wang", role: "General Member", img: "/images/team/jerry-wang.webp" },
-        { name: "Jonas Ens", role: "General Member", img: "/images/team/jonas-ens.webp" },
-        { name: "Logan Nielsen", role: "General Member", img: "/images/team/logan-nielsen.webp" },
-        { name: "Lukas Schuler Desnoyers", role: "General Member", img: "/images/team/lukas-schuler-desnoyers.webp" },
+        { name: "Max Landry", role: "General Member", img: "/images/team/max-landry.webp" },
         { name: "Monisha Kumar", role: "General Member", img: "/images/team/monisha-kumar.webp" },
-        { name: "Nate Katzer", role: "General Member", img: "/images/team/nate-katzer.webp" },
-        { name: "Nathan Holdsworth", role: "General Member", img: "/images/team/nathan-holdsworth.webp" },
-        { name: "Nimish Somawardana", role: "General Member", img: "/images/team/nimish-somawardana.webp" },
         { name: "Olutayo Akere", role: "General Member", img: "/images/team/olutayo-akere.webp" },
-        { name: "Phoenix Clark", role: "General Member", img: "/images/team/phoenix-clark.webp" },
         { name: "Rhys Burfitt", role: "General Member", img: "/images/team/rhys-burfitt.webp" },
         { name: "Riley Teeple", role: "General Member", img: "/images/team/riley-teeple.webp" },
-        { name: "Ryan Xu", role: "General Member", img: "/images/team/ryan-xu.webp" },
-        { name: "Ryan Zheng", role: "General Member", img: "/images/team/ryan-zheng.webp" },
-        { name: "Rylan Bratvold", role: "General Member", img: "/images/team/rylan-bratvold.webp" },
-        { name: "Sabrina Bi", role: "General Member", img: "/images/team/sabrina-bi.webp" },
       ]
     },
   ] satisfies { title: string; members: TeamMember[] }[],
