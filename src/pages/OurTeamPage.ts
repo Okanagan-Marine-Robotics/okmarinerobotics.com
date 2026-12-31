@@ -22,6 +22,7 @@ export function renderOurTeamPage(): string {
                   <div class="member-info">
                     <div class="member-name">${m.name}</div>
                     <div class="member-role">${m.role}</div>
+                    ${m.additionalRole ? `<div class="member-role">${m.additionalRole}</div>` : ''}
                     ${m.program ? `<div class="member-program">${m.program}</div>` : ''}
                   </div>
                 </div>
