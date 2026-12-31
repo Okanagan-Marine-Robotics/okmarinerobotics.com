@@ -2,7 +2,7 @@ import { sponsorsData } from '../data/siteData';
 
 export function renderSponsorsPage(): string {
   return `
-    <section class="section" style="padding-top: 50px; background: var(--bg-page);">
+    <section class="section inner-page">
       <div class="container">
         <div class="section-header">
           <span class="badge">Our Backers</span>
@@ -61,7 +61,7 @@ export function renderSponsorsPage(): string {
         </div>
 
         <div class="card" style="text-align: center; max-width: 820px; margin: 0 auto; padding: 40px;">
-          <h2 style="font-size: 1.8rem; font-weight: 800; color: var(--navy-deep); margin-bottom: 12px; text-transform: uppercase;">
+          <h2 style="font-size: 1.8rem; font-weight: 800; color: var(--navy-deep); margin-bottom: 12px;">
             Interested in Partnering With Us?
           </h2>
           <p style="color: var(--text-body); max-width: 600px; margin: 0 auto 24px; font-size: 1.05rem;">

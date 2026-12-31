@@ -2,7 +2,7 @@ import { journeyTimeline } from '../data/siteData';
 
 export function renderOurJourneyPage(): string {
   return `
-    <section class="section" style="padding-top: 50px; background: var(--bg-page);">
+    <section class="section inner-page">
       <div class="container">
         <div class="section-header">
           <span class="badge">Milestones & Growth</span>
@@ -28,7 +28,7 @@ export function renderOurJourneyPage(): string {
         </div>
 
         <div class="card" style="margin-top: 50px; text-align: center; max-width: 820px; margin-left: auto; margin-right: auto;">
-          <h2 style="font-size: 1.8rem; font-weight: 800; color: var(--navy-deep); margin-bottom: 12px; text-transform: uppercase;">
+          <h2 style="font-size: 1.8rem; font-weight: 800; color: var(--navy-deep); margin-bottom: 12px;">
             Be Part of Our Next Chapter
           </h2>
           <p style="color: var(--text-body); max-width: 650px; margin: 0 auto 24px; font-size: 1.05rem;">

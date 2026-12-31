@@ -4,10 +4,13 @@ export function renderOutreachPage(): string {
   const defaultItem = outreachData[0];
 
   return `
-    <section class="section" style="padding-top: 50px; background: var(--bg-page);">
+    <section class="section inner-page">
       <div class="container">
-        
-        <!-- Outreach Tabs matching live site -->
+        <div class="section-header">
+          <span class="badge">Community</span>
+          <h1 class="section-title">STEM Outreach</h1>
+        </div>
+
         <div class="outreach-tabs" id="outreachTabs">
           ${outreachData.map((item, idx) => `
             <button class="outreach-tab-btn ${idx === 0 ? 'active' : ''}" data-index="${idx}">
@@ -18,7 +21,7 @@ export function renderOutreachPage(): string {
 
         <!-- Active Tab Content Area -->
         <div id="outreachActiveContent" style="max-width: 1000px; margin: 0 auto;">
-          <h1 class="outreach-display-title" id="outreachTitle">${defaultItem.title}</h1>
+          <h2 class="outreach-display-title" id="outreachTitle">${defaultItem.title}</h2>
           
           <div class="outreach-photos-frame">
             <div class="outreach-photo-box">

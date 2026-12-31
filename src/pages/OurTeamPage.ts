@@ -2,7 +2,7 @@ import { teamData } from '../data/siteData';
 
 export function renderOurTeamPage(): string {
   return `
-    <section class="section" style="padding-top: 50px; background: var(--bg-page);">
+    <section class="section inner-page">
       <div class="container">
         <div class="section-header">
           <span class="badge">Team Roster</span>
