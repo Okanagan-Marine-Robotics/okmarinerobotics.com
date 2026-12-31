@@ -1,9 +1,20 @@
-import { siteConfig, navItems } from '../data/siteData';
+import { siteConfig, navItems, type NavItem } from '../data/siteData';
 
 export function renderHeader(currentPath: string): string {
-  function link(label: string, path: string) {
-    const current = currentPath === path ? 'aria-current="page"' : '';
-    return `<a href="${path}" ${current} data-nav>${label}</a>`;
+  function renderItem(item: NavItem, topLevel = false): string {
+    if ('path' in item) {
+      const current = currentPath === item.path ? 'aria-current="page"' : '';
+      return `<a href="${item.path}" ${current} data-nav>${item.label}</a>`;
+    }
+
+    return `
+      <details${topLevel ? ' name="navigation"' : ''}>
+        <summary>${item.label}</summary>
+        <div class="${topLevel ? 'nav-dropdown' : 'nav-submenu'}">
+          ${item.children.map(child => renderItem(child)).join('')}
+        </div>
+      </details>
+    `;
   }
 
   return `
@@ -18,15 +29,8 @@ export function renderHeader(currentPath: string): string {
             Menu
           </button>
           <div class="nav-menu" id="navMenu">
-            ${navItems.map(item => item.children ? `
-              <details name="navigation">
-                <summary>${item.label}</summary>
-                <div class="nav-dropdown">
-                  ${item.children.map(child => link(child.label, child.path)).join('')}
-                </div>
-              </details>
-            ` : link(item.label, item.path)).join('')}
-            <a href="/contact-us" class="btn" data-nav>Get involved <span aria-hidden="true">↗</span></a>
+            ${navItems.map(item => renderItem(item, true)).join('')}
+            <a href="/contact-us" class="btn" data-nav>Get Involved <span aria-hidden="true">↗</span></a>
           </div>
         </div>
       </nav>

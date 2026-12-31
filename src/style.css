@@ -219,17 +219,36 @@ h1, h2, h3, h4, h5, h6 {
   overflow: auto;
 }
 
-.nav-dropdown a {
+.nav-dropdown a, .nav-dropdown summary {
   display: block;
   padding: 8px 14px;
 }
 
-.nav-menu a, .hero-actions a {
+.nav-dropdown summary::after {
+  transform: rotate(-45deg);
+  margin-bottom: 2px;
+}
+
+.nav-dropdown details[open] > summary::after {
+  transform: rotate(45deg);
+  margin-bottom: 4px;
+}
+
+.nav-submenu {
+  padding-left: 18px;
+  font-size: .94rem;
+}
+
+.nav-submenu a {
+  color: #c7dae3;
+}
+
+.nav-menu > a, .nav-dropdown > a, .hero-actions a {
   color: white;
 }
 
 .nav-menu a:hover, summary:hover, .nav-menu [aria-current],
-.nav-menu details:has([aria-current]) summary, .hero-actions a:hover {
+.nav-menu details:has([aria-current]) > summary, .hero-actions a:hover {
   color: var(--mint);
 }
 

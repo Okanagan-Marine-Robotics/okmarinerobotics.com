@@ -40,24 +40,33 @@ export const siteConfig = {
   landAcknowledgment: "Okanagan Marine Robotics respectfully acknowledges that we learn and operate on the traditional, ancestral, unceded territory of the Syilx Okanagan Nation."
 };
 
-export const navItems = [
+export type NavItem =
+  | { label: string; path: string }
+  | { label: string; children: NavItem[] };
+
+export const navItems: NavItem[] = [
   {
     label: "Projects",
     children: [
-      { label: "AUV overview", path: "/auv" },
-      { label: "AUV mechanical", path: "/auv-mechanical" },
-      { label: "AUV electrical", path: "/auv-electrical" },
-      { label: "AUV software", path: "/auv-software" },
+      {
+        label: "AUV",
+        children: [
+          { label: "Overview", path: "/auv" },
+          { label: "Mechanical", path: "/auv-mechanical" },
+          { label: "Electrical", path: "/auv-electrical" },
+          { label: "Software", path: "/auv-software" }
+        ]
+      },
       { label: "Hydrofoil", path: "/hydrofoil" },
       { label: "RoboSub 2025", path: "/robosub-2025" },
       { label: "RoboSub 2024", path: "/robosub-2024" }
     ]
   },
   {
-    label: "Our team",
+    label: "Our Team",
     children: [
-      { label: "Meet the team", path: "/our-team" },
-      { label: "Our journey", path: "/our-journey" },
+      { label: "Meet the Team", path: "/our-team" },
+      { label: "Our Journey", path: "/our-journey" },
       { label: "Gallery", path: "/gallery" }
     ]
   },
@@ -65,8 +74,8 @@ export const navItems = [
   {
     label: "Sponsors",
     children: [
-      { label: "Our sponsors", path: "/sponsors" },
-      { label: "Sponsorship packages", path: "/sponsorships" }
+      { label: "Our Sponsors", path: "/sponsors" },
+      { label: "Sponsorship Packages", path: "/sponsorships" }
     ]
   }
 ];
