@@ -623,6 +623,20 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 /* Team Grid & Cards */
+.team-section {
+  margin-bottom: 60px;
+}
+
+.team-section h2 {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: var(--navy-deep);
+  margin-bottom: 24px;
+  border-left: 5px solid var(--ocean-blue);
+  padding-left: 14px;
+  text-transform: uppercase;
+}
+
 .team-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
