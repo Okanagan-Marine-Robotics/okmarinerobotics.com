@@ -1,18 +1,31 @@
 import { siteConfig, navItems, type NavItem } from '../data/siteData';
 
 export function renderHeader(currentPath: string): string {
-  function renderItem(item: NavItem, topLevel = false): string {
-    if ('path' in item) {
-      const current = currentPath === item.path ? 'aria-current="page"' : '';
-      return `<a href="${item.path}" ${current} data-nav>${item.label}</a>`;
+  function link(label: string, path: string) {
+    const current = currentPath === path ? 'aria-current="page"' : '';
+    return `<a href="${path}" ${current} data-nav>${label}</a>`;
+  }
+
+  function renderItem(item: NavItem): string {
+    if (!('children' in item)) return link(item.label, item.path);
+
+    const children = item.children.map(renderItem).join('');
+    if (item.path) {
+      return `
+        <div class="nav-project">
+          ${link(item.label, item.path)}
+          <details>
+            <summary aria-label="${item.label} divisions"></summary>
+            <div class="nav-submenu">${children}</div>
+          </details>
+        </div>
+      `;
     }
 
     return `
-      <details${topLevel ? ' name="navigation"' : ''}>
+      <details name="navigation">
         <summary>${item.label}</summary>
-        <div class="${topLevel ? 'nav-dropdown' : 'nav-submenu'}">
-          ${item.children.map(child => renderItem(child)).join('')}
-        </div>
+        <div class="nav-dropdown">${children}</div>
       </details>
     `;
   }
@@ -29,7 +42,7 @@ export function renderHeader(currentPath: string): string {
             Menu
           </button>
           <div class="nav-menu" id="navMenu">
-            ${navItems.map(item => renderItem(item, true)).join('')}
+            ${navItems.map(renderItem).join('')}
             <a href="/contact-us" class="btn" data-nav>Get Involved <span aria-hidden="true">↗</span></a>
           </div>
         </div>

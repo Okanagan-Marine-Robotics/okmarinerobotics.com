@@ -47,11 +47,10 @@ function renderApp() {
   if (!app) return;
 
   const path = getNormalizedPath();
-  const teamAnchor = path === '/our-team' ? window.location.hash : '';
   const pageRenderer = routes[path] || routes['/'];
 
   app.innerHTML = `
-    ${renderHeader(path + teamAnchor)}
+    ${renderHeader(path)}
     <main id="main-content" style="flex: 1;">
       ${pageRenderer()}
     </main>
@@ -80,9 +79,6 @@ function renderApp() {
 
   // Attach interactive events
   attachEventListeners();
-  if (teamAnchor) {
-    document.getElementById(teamAnchor.slice(1))?.scrollIntoView({ behavior: 'instant' });
-  }
 }
 
 function navigate(url: string) {
@@ -99,6 +95,19 @@ function attachEventListeners() {
       if (href && href.startsWith('/') && !href.startsWith('/docs') && !href.startsWith('/images')) {
         e.preventDefault();
         navigate(href);
+      }
+    });
+  });
+
+  document.querySelectorAll<HTMLDetailsElement>('.nav-project details').forEach(group => {
+    group.querySelector('summary')?.addEventListener('pointerenter', event => {
+      if (event.pointerType === 'mouse') group.open = true;
+    });
+
+    // Keep links in place until the pointer leaves the dropdown.
+    group.closest<HTMLElement>('.nav-dropdown')?.addEventListener('pointerleave', event => {
+      if (event.pointerType === 'mouse' && !group.contains(document.activeElement)) {
+        group.open = false;
       }
     });
   });

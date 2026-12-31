@@ -219,19 +219,36 @@ h1, h2, h3, h4, h5, h6 {
   overflow: auto;
 }
 
-.nav-dropdown a, .nav-dropdown summary {
+.nav-dropdown a {
   display: block;
   padding: 8px 14px;
 }
 
-.nav-dropdown summary::after {
-  transform: rotate(-45deg);
-  margin-bottom: 2px;
+.nav-project > a {
+  display: flex;
+  align-items: center;
+  margin-right: 44px;
+  min-height: 44px;
+  color: white;
 }
 
-.nav-dropdown details[open] > summary::after {
+.nav-project summary {
+  position: absolute;
+  right: 0;
+  bottom: 100%;
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+}
+
+.nav-project summary::after {
+  transform: rotate(-45deg);
+  margin: 0;
+}
+
+.nav-project details[open] > summary::after {
   transform: rotate(45deg);
-  margin-bottom: 4px;
 }
 
 .nav-submenu {
@@ -540,7 +557,6 @@ h1, h2, h3, h4, h5, h6 {
 
 /* Team Grid & Cards */
 .team-section {
-  scroll-margin-top: 32px;
   margin-bottom: 60px;
 }
 

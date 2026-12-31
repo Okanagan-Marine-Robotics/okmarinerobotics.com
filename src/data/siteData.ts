@@ -42,7 +42,7 @@ export const siteConfig = {
 
 export type NavItem =
   | { label: string; path: string }
-  | { label: string; children: NavItem[] };
+  | { label: string; children: NavItem[]; path?: string };
 
 export const navItems: NavItem[] = [
   {
@@ -50,22 +50,14 @@ export const navItems: NavItem[] = [
     children: [
       {
         label: "AUV",
+        path: "/auv",
         children: [
-          { label: "Overview", path: "/auv" },
           { label: "Mechanical", path: "/auv-mechanical" },
           { label: "Electrical", path: "/auv-electrical" },
           { label: "Software", path: "/auv-software" }
         ]
       },
-      {
-        label: "Hydrofoil",
-        children: [
-          { label: "Overview", path: "/hydrofoil" },
-          { label: "Mechanical", path: "/our-team#hydrofoil-mechanical" },
-          { label: "Electrical", path: "/our-team#hydrofoil-electrical" },
-          { label: "Software", path: "/our-team#hydrofoil-software" }
-        ]
-      },
+      { label: "Hydrofoil", path: "/hydrofoil" },
       { label: "RoboSub 2025", path: "/robosub-2025" },
       { label: "RoboSub 2024", path: "/robosub-2024" }
     ]
