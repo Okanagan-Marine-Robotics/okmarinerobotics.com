@@ -63,7 +63,7 @@ export function renderAuvElectricalPage(): string {
         <div style="display: flex; flex-direction: column; gap: 40px;">
           ${modules.map((m, idx) => `
             <div class="card feature-card">
-              <div style="order: ${idx % 2 === 0 ? 1 : 2}; background: #F8FAFC; border-radius: var(--radius-md); padding: 20px; display: flex; align-items: center; justify-content: center; border: 1px solid var(--border-color);">
+              <div style="order: ${idx % 2 === 0 ? 1 : 2}; padding: 20px; display: flex; align-items: center; justify-content: center;">
                 <img src="${m.img}" alt="${m.title}" style="max-height: 280px; object-fit: contain;" />
               </div>
               <div style="order: ${idx % 2 === 0 ? 2 : 1};">

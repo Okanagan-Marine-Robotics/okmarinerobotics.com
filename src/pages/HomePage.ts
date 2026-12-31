@@ -75,11 +75,9 @@ export function renderHomePage(): string {
     <section class="section section-white">
       <div class="container">
         <div class="section-header">
-          <span class="badge">Industry Partners</span>
-          <h2 class="section-title">Our Generous Sponsors</h2>
-          <p class="section-subtitle">Our team's success is made possible by the incredible support of industry leaders and institutional grants.</p>
+          <h2 class="section-title">Our sponsors</h2>
         </div>
-        <div class="sponsors-grid">
+        <div class="sponsors-grid home-sponsors">
           ${allSponsors.map(s => `
             <div class="sponsor-card">
               <img src="${s.logo}" alt="${s.name}" loading="lazy" />
@@ -88,7 +86,7 @@ export function renderHomePage(): string {
         </div>
         <div style="text-align: center; margin-top: 36px;">
           <a href="/sponsorships" class="btn btn-secondary" data-nav>
-            Become a Sponsor & View Tier Deck
+            Explore sponsorship packages ↗
           </a>
         </div>
       </div>

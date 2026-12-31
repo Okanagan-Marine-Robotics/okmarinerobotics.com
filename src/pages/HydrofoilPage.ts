@@ -12,7 +12,7 @@ export function renderHydrofoilPage(): string {
 
         <div class="card" style="padding: 0; overflow: hidden; margin-bottom: 50px;">
           <img src="${heroImg}" alt="Hydrofoil project concept" style="width: 100%; max-height: 480px; object-fit: cover;" />
-          <div style="padding: 36px;">
+          <div style="padding-top: 32px;">
             <h2 style="font-size: 1.8rem; font-weight: 800; color: var(--navy-deep); margin-bottom: 12px;">
               Next Horizon: Hydrodynamic Flight
             </h2>
