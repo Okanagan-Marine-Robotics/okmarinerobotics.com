@@ -1,0 +1,57 @@
+@keyframes enter {
+  from {
+    opacity: 0;
+    translate: 0 14px;
+  }
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero .container > *,
+  .inner-page .section-header > * {
+    animation: enter 520ms cubic-bezier(.22, 1, .36, 1) backwards;
+  }
+
+  .hero h1, .inner-page h1 { animation-delay: 60ms; }
+  .hero-lead, .inner-page .section-subtitle { animation-delay: 120ms; }
+  .hero-actions { animation-delay: 180ms; }
+
+  .inner-page > .container > :nth-child(2) {
+    animation: enter 420ms ease-out 100ms backwards;
+  }
+
+  .nav-menu details[open] > :is(.nav-dropdown, .nav-submenu) {
+    animation: enter 180ms ease-out;
+  }
+
+  .nav-project summary::after {
+    transition: transform var(--transition-fast);
+  }
+
+  /* Unsupported browsers show the content immediately. */
+  @supports (animation-timeline: view()) and (animation-range: entry 0% cover 100px) {
+    .project-card, .benefits > div, .timeline-item, .gallery-item,
+    .member-card, .sponsor-card, .card-grid > .card, .feature-card {
+      animation: enter auto ease-out backwards;
+      animation-timeline: view();
+      animation-range: entry 0% cover 100px;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+
+  *, *::before, *::after {
+    transition-duration: 0s !important;
+  }
+
+  .project-card:hover .project-img-wrap img,
+  .gallery-item:hover img,
+  .social-btn:hover {
+    transform: none;
+  }
+}

@@ -1,4 +1,5 @@
 import './style.css';
+import './motion.css';
 import { renderHeader } from './components/Header';
 import { renderFooter } from './components/Footer';
 import { renderHomePage } from './pages/HomePage';
