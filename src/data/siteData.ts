@@ -57,7 +57,15 @@ export const navItems: NavItem[] = [
           { label: "Software", path: "/auv-software" }
         ]
       },
-      { label: "Hydrofoil", path: "/hydrofoil" },
+      {
+        label: "Hydrofoil",
+        children: [
+          { label: "Overview", path: "/hydrofoil" },
+          { label: "Mechanical", path: "/our-team#hydrofoil-mechanical" },
+          { label: "Electrical", path: "/our-team#hydrofoil-electrical" },
+          { label: "Software", path: "/our-team#hydrofoil-software" }
+        ]
+      },
       { label: "RoboSub 2025", path: "/robosub-2025" },
       { label: "RoboSub 2024", path: "/robosub-2024" }
     ]

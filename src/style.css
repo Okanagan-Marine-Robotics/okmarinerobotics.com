@@ -540,6 +540,7 @@ h1, h2, h3, h4, h5, h6 {
 
 /* Team Grid & Cards */
 .team-section {
+  scroll-margin-top: 32px;
   margin-bottom: 60px;
 }
 

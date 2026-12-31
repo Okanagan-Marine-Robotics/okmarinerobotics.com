@@ -11,7 +11,7 @@ export function renderOurTeamPage(): string {
         </div>
 
         ${teamData.sections.map(section => `
-          <section class="team-section">
+          <section class="team-section" id="${section.title.toLowerCase().replace(/[^a-z0-9]+/g, '-')}">
             <h2>${section.title}</h2>
             <div class="team-grid">
               ${section.members.map(m => `

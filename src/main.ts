@@ -47,10 +47,11 @@ function renderApp() {
   if (!app) return;
 
   const path = getNormalizedPath();
+  const teamAnchor = path === '/our-team' ? window.location.hash : '';
   const pageRenderer = routes[path] || routes['/'];
 
   app.innerHTML = `
-    ${renderHeader(path)}
+    ${renderHeader(path + teamAnchor)}
     <main id="main-content" style="flex: 1;">
       ${pageRenderer()}
     </main>
@@ -79,6 +80,9 @@ function renderApp() {
 
   // Attach interactive events
   attachEventListeners();
+  if (teamAnchor) {
+    document.getElementById(teamAnchor.slice(1))?.scrollIntoView({ behavior: 'instant' });
+  }
 }
 
 function navigate(url: string) {
